@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Tracklist manager 2</string>
+    <string name="title_activity_enter_items">EnterItems</string>
+    <string name="title_activity_display_items">DisplayItems</string>
+</resources>
